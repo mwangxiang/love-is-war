@@ -22,3 +22,4 @@
 | mind-016 | 牵手后没去家里，不等于关系失败 | 节奏判断 / 过度推进 / 关系阶段 | references/cards/mind-016.md |
 | mind-017 | 人生做减法，是给自己喘息空间 | 人生减法 / 婚姻选择 / 精力管理 | references/cards/mind-017.md |
 | mind-018 | 对方不联系也是选择：接受边界比找理由更重要 | 拒绝接受 / 选择权 / 边界 / 健康退 | references/cards/mind-018.md |
+| mind-019 | 别把伴侣当“拯救”，关系才有空间成为连接 | 把对方当全部、太依赖、没有TA就不行、要空间、患得患失、上头依赖、安全感外包 | references/cards/mind-019.md |

@@ -26,3 +26,4 @@
 | chat-020 | 对方情绪低落时，陪伴不是追问状态 | (见命题) | references/cards/chat-020.md |
 | chat-021 | 亲密尺度的第一原则：双方互动与安全感，而非刺激度 | (见命题) | references/cards/chat-021.md |
 | chat-022 | 推进过头时，主动后退比继续加压更成熟 | (见命题) | references/cards/chat-022.md |
+| chat-023 | 初识聊天不是面试：用低压力好奇替代表现焦虑 | 初识聊天、没话题、不知道说什么、怕说错搞砸、相亲第一次聊、表现焦虑 | references/cards/chat-023.md |
